@@ -25,7 +25,7 @@ There's a table of 15 slopes with standard errors.
 A detection wavelength for ome and nme2, checked on their spectra the way you did for 249 nm; whether ±0.05 min still fits the peaks on the 0.50 min gradient; and any co-elution.
 
 ## Checks to do myself (for the judgment log)
-- [ ] CHECK 2 in `analysis.ipynb`: the detection wavelengths of `ome` and `nme2`.
+- [x] CHECK 2 in `analysis.ipynb`: the detection wavelengths of `ome` and `nme2`.
 - [x] CHECK 4: one percent change per aldehyde, by calculator.
 - [x] CHECK 5: the scatter, counted by eye.
 - [x] Compare `CONCENTRATIONS_MM` in the notebook with `loaders.py`, lines 159 to 163, of mocca2 0.1.18. Write down how many of the 12 values match.
