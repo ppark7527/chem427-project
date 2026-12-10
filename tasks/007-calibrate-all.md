@@ -2,7 +2,7 @@
 
 - **Status:** active
 - **Created:** 2026-11-22
-- **Updated:** 2026-11-23
+- **Updated:** 2026-12-10
 - **Due:** 2026-12-01 11:59pm
 
 ## Goal
@@ -24,6 +24,16 @@ There's a table of 15 slopes with standard errors.
 ## Decisions to record
 A detection wavelength for ome and nme2, checked on their spectra the way you did for 249 nm; whether ±0.05 min still fits the peaks on the 0.50 min gradient; and any co-elution.
 
+## Checks to do myself (for the judgment log)
+- [ ] CHECK 2 in `analysis.ipynb`: the detection wavelengths of `ome` and `nme2`.
+- [x] CHECK 4: one percent change per aldehyde, by calculator.
+- [x] CHECK 5: the scatter, counted by eye.
+- [x] Compare `CONCENTRATIONS_MM` in the notebook with `loaders.py`, lines 159 to 163, of mocca2 0.1.18. Write down how many of the 12 values match.
+
 ## Progress log
+- 2026-12-09: the assistant added the 15 calibrations to `analysis.ipynb`. From the 0.50 to the 2.50 min gradient, the slopes rise from 272.2 ± 5.5 to 294.6 ± 2.5 (`ba`), 320.5 ± 2.8 to 351.3 ± 3.6 (`ome`) and 596.8 ± 14.2 to 671.4 ± 8.6 mAU s/mM (`nme2`). The widest peak is 0.87 s at half height, so the 6 s window covers it.
+- 2026-12-10: compared `CONCENTRATIONS_MM` with lines 159 to 163 of `loaders.py` on GitHub (https://github.com/Bayer-Group/MOCCA/blob/main/src/mocca2/example_data/loaders.py#L159-L163). All 12 values match, so no slope changed. This checks the copying, not how the solutions were made.
+- **TO FILL IN (you):** the wavelengths you accepted or changed, and why. ___
 
 ## Outcome
+**TO FILL IN (you):** does the slope depend on gradient length, and what causes the scatter? ___

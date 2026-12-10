@@ -20,6 +20,15 @@ Compute the area per mM of series 1 level 075 on all five gradients and compare 
 ## Done when
 Recorded whether it's high on every gradient or only on the 2.50 min gradient, and EXCLUDED_STANDARDS follows from that, with a reason written in cell 18.
 
+## Checks to do myself (for the judgment log)
+- [ ] CHECK 3 in `analysis.ipynb`: the five benzaldehyde slopes with and without series 1 level 075.
+- [ ] Look in Haas et al. (2023) for how the two series were prepared, and write down the page or section.
+
 ## Progress log
+- 2026-12-09: the assistant added the comparison to `analysis.ipynb`. Series 1 level 075 is high on all five gradients: 9.3 to 11.8 times series 2 level 075 at 249 nm, and 12.5 to 15.4 times at 281 nm, where the detector is not saturated. The five runs were injected one after another, from 12:43 to 12:57.
+- 2026-12-09, Where looked: Haas et al. (2023), SI section S5, p. S23, and section S6, pp. S26 to S27
+- 2026-12-09, What it says: each calibration was repeated once, as duplicate experiments
+- 2026-12-09, What it doesn't say: whether the solutions were made separately
 
 ## Outcome
+**TO FILL IN (you):** solution or injection, what you left out, and the slope before and after. ___
