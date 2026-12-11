@@ -1,8 +1,8 @@
 # 009: Final Submission
 
-- **Status:** active
+- **Status:** done
 - **Created:** 2026-12-09
-- **Updated:** 2026-12-09
+- **Updated:** 2026-12-10
 - **Due:** 2026-12-09 11:59pm
 
 ## Goal
@@ -21,7 +21,7 @@ One pushed commit holds the finished notebook, the data, the judgment log, the v
 The Canvas entry is in, and the commit opens on GitHub with every file above.
 
 ## Progress log
-- **TO FILL IN (you):** dated entries as you finish the steps. ___
+- 2026-12-10 committed and pushed to Github.
 
 ## Outcome
-**TO FILL IN (you):** ___
+Done with chem427-project repository.

@@ -1,9 +1,9 @@
 # 006: Series 1 Level 075 Outlier: Solution or Injection?
 
-- **Status:** active
+- **Status:** done
 - **Created:** 2026-11-22
-- **Updated:** 2026-11-23
-- **Due:** 2026-12-01 11:59pm
+- **Updated:** 2026-12-10
+- **Due:** 2026-12-09 11:59pm
 
 ## Goal
 Compute the area per mM of series 1 level 075 on all five gradients and compare it with series 2 and with the other levels (075).
@@ -22,13 +22,14 @@ Recorded whether it's high on every gradient or only on the 2.50 min gradient, a
 
 ## Checks to do myself (for the judgment log)
 - [ ] CHECK 3 in `analysis.ipynb`: the five benzaldehyde slopes with and without series 1 level 075.
-- [x] Look in Haas et al. (2023) for how the two series were prepared, and write down the page or section.
+- [x] Look in Haas et al. (2023) for how the two series were prepared, and write down the page or section. (SI section S5, page S23)
 
 ## Progress log
 - 2026-12-09: the assistant added the comparison to `analysis.ipynb`. Series 1 level 075 is high on all five gradients: 9.3 to 11.8 times series 2 level 075 at 249 nm, and 12.5 to 15.4 times at 281 nm, where the detector is not saturated. The five runs were injected one after another, from 12:43 to 12:57.
 - 2026-12-09, Where looked: Haas et al. (2023), SI section S5, p. S23, and section S6, pp. S26 to S27
 - 2026-12-09, What it says: each calibration was repeated once, as duplicate experiments
 - 2026-12-09, What it doesn't say: whether the solutions were made separately
+- 2026-12-10: Check 3 skipped, see cell 42 for the 2.50 min slope before and after
 
 ## Outcome
-**TO FILL IN (you):** solution or injection, what you left out, and the slope before and after. ___
+The errors were due to solution because it was about 10 times to high on all 5 gradients and compared with series 2 level 075 (which perfomed as expected). Thus, series 1 level 075 was left out on all five gradients. Slope would be 824.8 ± 1135.0 with it, and is 294.6 ± 2.5 mAU s/mM without it. In reference data, SI doesn't say how the two series were prepared, so I can't prove it was the solution.

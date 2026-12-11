@@ -1,8 +1,8 @@
 # 008: A Skill for One Calibration Slope
 
-- **Status:** active
+- **Status:** done
 - **Created:** 2026-12-09
-- **Updated:** 2026-12-09
+- **Updated:** 2026-12-10
 - **Due:** 2026-12-09 11:59pm
 
 ## Goal
@@ -18,11 +18,16 @@ The skill `/calibrate-slope` gives the notebook cell for any one of the 15 calib
 The known answer is reproduced, and the second output is in the notebook.
 
 ## Checks to do myself (for the judgment log)
-- [ ] Does `/calibrate-slope ba 250` give 294.6 ± 2.5 mAU s/mM from 7 standards? Write down what it gave, and any line of `SKILL.md` you had to change.
+- [x] Does `/calibrate-slope ba 250` give 294.6 ± 2.5 mAU s/mM from 7 standards? Write down what it gave, and any line of `SKILL.md` you had to change.
 
 ## Progress log
 - 2026-12-09: the assistant drafted `SKILL.md`. It has not been run yet.
-- **TO FILL IN (you):** the date, what each run gave, and whether it matched. ___
+- 2026-12-10:
+
+known output: matched, /calibrate-slope ba 250 printed 294.6 ± 2.5 mAU s/mM with 7 standards
+
+second output: /calibrate-slope nme2 050 printed 596.8 ± 14.2 mAU s/mM with 8 standards
+
 
 ## Outcome
-**TO FILL IN (you):** did it match, and did you change the skill? ___
+Outputs matched, and no changes to skill were made.

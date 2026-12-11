@@ -26,10 +26,10 @@ Newest first. Change the link to `archive/NNN-slug.md` when a task moves.
 
 | Number | Task | Status | Due |
 |---|---|---|---|
-| 009 | [Final Submission](009-final-submission.md) | active | 2026-12-09 |
-| 008 | [A Skill for One Calibration Slope](008-calibrate-skill.md) | active | 2026-12-09 |
-| 007 | [Calibrating Every Gradient and Analyte](007-calibrate-all.md) | active | 2026-12-01 |
-| 006 | [Series 1 Level 075 Outlier: Solution or Injection?](006-outlier-check.md) | active | 2026-12-01 |
+| 009 | [Final Submission](archive/009-final-submission.md) | done | 2026-12-09 |
+| 008 | [A Skill for One Calibration Slope](archive/008-calibrate-skill.md) | done | 2026-12-09 |
+| 007 | [Calibrating Every Gradient and Analyte](archive/007-calibrate-all.md) | done | 2026-12-09 |
+| 006 | [Series 1 Level 075 Outlier: Solution or Injection?](archive/006-outlier-check.md) | done | 2026-12-09 |
 | 005 | [Project Working Draft](archive/005-project-working-draft.md) | done | 2026-11-22 |
 | 004 | [First Calibration Analysis/Results](archive/004-first-calibration.md) | done | 2026-11-22 |
 | 003 | [Topic declaration](archive/003-topic-declaration.md) | done | 2026-11-08 |
